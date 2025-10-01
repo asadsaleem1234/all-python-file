@@ -1,0 +1,1 @@
+{"name": ["Hamza", "gd", "gd"], "roll_no": ["67", "5", "4"], "department": ["Softwarre", "df", "dd"]}
