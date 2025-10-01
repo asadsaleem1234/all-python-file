@@ -1,0 +1,1 @@
+student_data ={'Name': ['f', 'f'], 'Redg_NO': ['f', 'f'], 'department': ['f', 'f']}
